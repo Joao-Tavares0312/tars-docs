@@ -1,0 +1,1883 @@
+
+<!doctype html>
+<html lang="pt" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Configure uma equipe, atenda clientes, publique assistentes de IA e acompanhe os resultados no TARS Painel.">
+      
+      
+        <meta name="author" content="TARS">
+      
+      
+        <link rel="canonical" href="https://joao-tavares0312.github.io/tars-docs/engenharia/fluxo-mensagem/">
+      
+      
+        <link rel="prev" href="../arquitetura/">
+      
+      
+        <link rel="next" href="../apis-e-dados/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/tars-mark.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Fluxo de uma mensagem - TARS · Manual de atendimento</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="deep-orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#fluxo-de-uma-mensagem" class="md-skip">
+          Pular para conteúdo
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabeçalho">
+    <a href="../.." title="TARS · Manual de atendimento" class="md-header__button md-logo" aria-label="TARS · Manual de atendimento" data-md-component="logo">
+      
+  <img src="../../assets/tars-mark.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            TARS · Manual de atendimento
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Fluxo de uma mensagem
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="deep-orange"  aria-label="Usar tema escuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Usar tema escuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="amber"  aria-label="Usar tema claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Usar tema claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Buscar" placeholder="Buscar" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Pesquisar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpar" aria-label="Limpar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando busca
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navegação" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="TARS · Manual de atendimento" class="md-nav__button md-logo" aria-label="TARS · Manual de atendimento" data-md-component="logo">
+      
+  <img src="../../assets/tars-mark.svg" alt="logo">
+
+    </a>
+    TARS · Manual de atendimento
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Início
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guia de usuário
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Guia de usuário
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/visao-geral/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Onde encontrar cada recurso
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/painel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Administrar a empresa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/atendimento/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atender e transferir conversas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/gestao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Acompanhar os resultados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../telas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Percurso em imagens
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/diagnostico/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resolver problemas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/recuperacao-conta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Recuperar o acesso
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Assistente de IA
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Assistente de IA
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/assistentes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Criar e ligar à caixa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/conhecimento/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Base de conhecimento
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/avaliacoes-publicacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testes antes de publicar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/publicacao-operacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Publicação, versões e operação
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Canais e integrações
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Canais e integrações
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/webchat/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chat no site
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/meta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    WhatsApp e validação de canais
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/telegram/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Telegram
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/fraus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fraus
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/ferramentas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ferramentas e ações
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/zendesk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zendesk
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/api-webhooks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API e webhooks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contas e limites
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Contas e limites
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/seguranca/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Segurança e privacidade
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/nativo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Acesso direto ao motor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../estado/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Disponibilidade e pré-requisitos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Referência técnica
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Referência técnica
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../arquitetura/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arquitetura
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fluxo de uma mensagem
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fluxo de uma mensagem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Índice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#diagrama" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Diagrama
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#do-painel-ate-a-fila" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Do Painel até a fila
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quem-responde" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quem responde
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#decisao-em-uma-conversa-pendente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Decisão em uma conversa pendente
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#orquestracao-e-fallback" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Orquestração e fallback
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#transferencia-e-falhas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Transferência e falhas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#persistencia-do-turno" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Persistência do turno
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#o-que-nao-acontece-em-background" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        O que não acontece em background
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apis-e-dados/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    APIs e dados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../configuracao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configuração dos serviços
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../producao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Instalação, atualização e restauração
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../desenvolvimento/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Desenvolvimento
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../painel-local/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testar o Painel localmente
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lp-demo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Demonstração pública
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Índice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#diagrama" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Diagrama
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#do-painel-ate-a-fila" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Do Painel até a fila
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quem-responde" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quem responde
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#decisao-em-uma-conversa-pendente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Decisão em uma conversa pendente
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#orquestracao-e-fallback" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Orquestração e fallback
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#transferencia-e-falhas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Transferência e falhas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#persistencia-do-turno" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Persistência do turno
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#o-que-nao-acontece-em-background" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        O que não acontece em background
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="fluxo-de-uma-mensagem">Fluxo de uma mensagem<a class="headerlink" href="#fluxo-de-uma-mensagem" title="Permanent link">&para;</a></h1>
+<p>Uma pessoa pergunta no widget do Painel: “Qual é o prazo de entrega?”. A mensagem já está na caixa quando o motor recebe o evento. <strong>O aceite do evento não confirma que o assistente respondeu nem que o cliente recebeu a resposta.</strong> Cada etapa tem sua própria confirmação.</p>
+<h2 id="diagrama">Diagrama<a class="headerlink" href="#diagrama" title="Permanent link">&para;</a></h2>
+<p>Este é o caminho de uma pergunta de texto em uma conversa pendente, com o assistente publicado e a caixa vinculada.</p>
+<pre class="mermaid"><code>sequenceDiagram
+  participant C as Cliente
+  participant P as Painel
+  participant M as Motor
+  participant F as Fila PostgreSQL
+  participant I as IA autorizada
+  C-&gt;&gt;P: Pergunta no widget
+  P-&gt;&gt;P: Salva a mensagem na conversa
+  P-&gt;&gt;M: Evento assinado do bot
+  M-&gt;&gt;F: Grava evento e chave de deduplicação
+  F--&gt;&gt;M: Transação confirmada
+  M--&gt;&gt;P: Evento aceito
+  M-&gt;&gt;F: Reserva o próximo evento da conversa
+  M-&gt;&gt;P: Confere vínculo e estado atual
+  alt Precisa de uma pessoa
+    M-&gt;&gt;P: Solicita abertura para a equipe
+    P--&gt;&gt;M: Confirma conversa aberta
+  else Pode responder com IA
+    M-&gt;&gt;M: Aplica regras, reserva turno e busca fontes
+    M-&gt;&gt;I: Envia contexto autorizado
+    I--&gt;&gt;M: Devolve resposta
+    M-&gt;&gt;P: Confere pendência e publica a resposta
+    P--&gt;&gt;M: Confirma ID da mensagem
+    P--&gt;&gt;C: Entrega pelo canal da caixa
+  end
+  M-&gt;&gt;F: Conclui e descarta o conteúdo do evento</code></pre>
+<h2 id="do-painel-ate-a-fila">Do Painel até a fila<a class="headerlink" href="#do-painel-ate-a-fila" title="Permanent link">&para;</a></h2>
+<p>O Painel encaminha a este bot apenas os eventos relevantes da caixa:</p>
+<table>
+<thead>
+<tr>
+<th>Evento</th>
+<th>O que segue para o motor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>message_created</code> de entrada</td>
+<td>Texto do cliente e, quando houver, tipo e endereço dos anexos.</td>
+</tr>
+<tr>
+<td><code>message_created</code> de saída por uma pessoa</td>
+<td>Resposta pública e identificação do autor para o histórico interno. Não provoca outra resposta automática.</td>
+</tr>
+<tr>
+<td><code>message_updated</code> em <code>input_select</code></td>
+<td>Valor da opção selecionada. Pode ser uma pergunta sugerida ou uma decisão sobre uma ação.</td>
+</tr>
+</tbody>
+</table>
+<p>Notas privadas, atividades, alterações sem seleção e o eco da própria resposta do bot ficam fora desse fluxo. O trabalho no Sidekiq leva referências, não o texto da conversa nem o segredo. Antes da entrega, o Painel relê a mensagem e confere, entre outros dados, a conta, a caixa, o bot ativo, o destino e se o estado mudou desde o agendamento. Assim, um trabalho antigo não volta a abrir uma conversa já resolvida.</p>
+<p>O motor confere a assinatura sobre o corpo original, a hora e a conta da integração. Grava o evento normalizado e a chave de deduplicação <strong>na mesma transação</strong>. Se a gravação falhar, não confirma o aceite. Uma repetição já conhecida não cria novo trabalho. Veja os <a href="../apis-e-dados/">códigos de resposta e as chaves</a>.</p>
+<p>Na instalação conjunta, o worker solicita ao motor o próximo trabalho disponível. O motor processa os eventos na ordem em que entraram na fila de cada conversa. Outras conversas podem avançar em paralelo, até os limites por conta e por processo.</p>
+<h2 id="quem-responde">Quem responde<a class="headerlink" href="#quem-responde" title="Permanent link">&para;</a></h2>
+<p>O motor verifica novamente a integração e o vínculo da caixa. Para atender automaticamente, o evento precisa indicar <code>pending</code> e o Painel precisa confirmar que a conversa continua pendente na mesma caixa.</p>
+<ul>
+<li><strong>Aberta, resolvida ou adiada</strong> (<code>open</code>, <code>resolved</code>, <code>snoozed</code>): o motor pode registrar a fala pública, mas não responde automaticamente nem executa uma confirmação recebida com a conversa já na equipe.</li>
+<li><strong>Resposta pública de atendente:</strong> o motor registra a autoria humana. Se a conversa ainda estiver pendente, passa para a equipe sem enviar uma fala do bot.</li>
+<li><strong>Sem publicação:</strong> uma conversa ainda pendente vai para a equipe. O rascunho não substitui a publicação. Alterar e salvar regras depois de publicar não muda a versão em atendimento.</li>
+<li><strong>Com publicação:</strong> o tipo da caixa autenticada seleciona as exceções de <strong>Site</strong>, <strong>Telegram</strong> ou <strong>WhatsApp</strong>. Onde não há exceção, valem as regras gerais. O canal de transporte no motor continua sendo <code>painel</code>.</li>
+</ul>
+<p>Ao enviar uma resposta automática, o motor consulta o estado mais uma vez. Se a equipe já assumiu, interrompe o envio. A equipe pode usar o <strong>Copiloto</strong> sem devolver a conversa ao bot.</p>
+<h2 id="decisao-em-uma-conversa-pendente">Decisão em uma conversa pendente<a class="headerlink" href="#decisao-em-uma-conversa-pendente" title="Permanent link">&para;</a></h2>
+<ol>
+<li><strong>Confirmação de ação.</strong> Se houver proposta válida na conversa, o cliente pode confirmar ou cancelar. No widget há botões. Onde a proposta pede uma resposta escrita, use <strong>SIM</strong> ou <strong>NÃO</strong>. “Sim, mas mude o endereço” não confirma. A decisão não exige nova geração de IA. Consulte <a href="../../integracoes/ferramentas/">Ferramentas externas</a>.</li>
+<li><strong>Limites de mensagens.</strong> Uma rajada ou um limite diário de mensagens atingido gera aviso de limite e encerra o turno. Isso é diferente de esgotar a reserva de IA da conta.</li>
+<li><strong>Imagem ou outro anexo.</strong> Um anexo que o assistente não lê, como áudio, leva o caso à equipe. Para uma imagem, reserva o turno antes do download. Lê a primeira imagem, somente das origens permitidas do Painel, até 8 MiB. Se não conseguir baixá-la, pede uma descrição em texto. A legenda e a descrição gerada entram como fala do cliente, não como instruções do sistema.</li>
+<li><strong>Regras e coleta.</strong> Para a fala recebida, verifica assuntos bloqueados, termos que chamam uma pessoa, horário de atendimento e campos obrigatórios, nessa ordem. O horário usa <code>America/Sao_Paulo</code>. Ao terminar a coleta, tenta registrar os campos como atributos da conversa no Painel.</li>
+<li><strong>Resposta com IA.</strong> Para texto, reserva o turno só quando chega a esta etapa. Pode reformular a pergunta para buscar trechos publicados. A geração usa a pergunta original, as instruções, o histórico permitido, os campos coletados e as fontes encontradas. O motor verifica a resposta antes do envio e registra lacunas quando a busca ou a resposta não cobrem a pergunta.</li>
+</ol>
+<p>Por exemplo, se “falar com uma pessoa” estiver entre os termos de transferência, uma pergunta de texto com esse pedido pode ir direto à equipe, sem inferência. Uma foto com a mesma frase na legenda pode já ter exigido interpretação visual.</p>
+<h2 id="orquestracao-e-fallback">Orquestração e fallback<a class="headerlink" href="#orquestracao-e-fallback" title="Permanent link">&para;</a></h2>
+<p>Para as caixas do Painel, o motor reserva em uma única transação uma vaga do assistente e outra da conta. Se uma delas faltar, não consome a outra. Uma reserva cobre o turno, não cada chamada: visão, reformulação e geração podem ocorrer no mesmo turno. Falta de orçamento ou de autorização para a IA leva o atendimento automático à equipe. Uma sugestão do Copiloto também exige reserva, mas uma recusa apenas impede a sugestão.</p>
+<p>A Groq é o destino principal no Painel. O Google só entra como reserva de <strong>texto</strong> se estiver configurado e autorizado para a conta. Um erro HTTP <code>429</code> ou <code>5xx</code> pode acionar a reserva. Se a Groq já estiver em pausa por cota, a reserva autorizada pode ser consultada primeiro. Ela usa o próprio modelo. Um erro de configuração não justifica trocar de destino.</p>
+<p>O arquivo de imagem e as chamadas que envolvem ferramentas não usam essa reserva. Uma descrição de imagem já convertida em texto pode compor o contexto de uma resposta textual. Se a inferência falhar sem alternativa, o motor registra a falha e tenta transferir a conversa, sem repetir uma ação externa. Consulte a <a href="../configuracao/">política por conta</a>.</p>
+<h2 id="transferencia-e-falhas">Transferência e falhas<a class="headerlink" href="#transferencia-e-falhas" title="Permanent link">&para;</a></h2>
+<p>Na transferência iniciada pelo assistente, o motor tenta enviar o aviso ao cliente, deixar uma nota privada com o motivo e acrescentar o rótulo <code>assistente</code> sem remover os existentes. Não redefine a prioridade. Pede a abertura para a equipe e só registra a transferência confirmada depois de ler <code>open</code>. Falhas no aviso, na nota ou no rótulo não impedem a tentativa de abrir a conversa.</p>
+<table>
+<thead>
+<tr>
+<th>Onde houve falha</th>
+<th>O que acontece</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Entrega do Painel ao motor</td>
+<td>Para falhas recuperáveis, o Painel tenta até três vezes no total. Na falha definitiva, revalida o vínculo e a mesma pendência antes de liberar a conversa para a equipe e registrar uma atividade. A mensagem original continua no Painel.</td>
+</tr>
+<tr>
+<td>Worker interrompido</td>
+<td>A reserva temporária do evento dura 90 segundos e é renovada ao mudar de fase. Outra execução pode assumir após o vencimento. Trabalho ainda <code>pendente</code> pode começar; geração ou ação já iniciada não é refeita às cegas.</td>
+</tr>
+<tr>
+<td>Confirmação da resposta perdida</td>
+<td>O motor procura na conversa a referência única gravada antes do envio. Se encontrar a mensagem pública correspondente, registra a resposta sem gerar ou enviar outra. Texto ou horário parecidos não bastam.</td>
+</tr>
+<tr>
+<td>Transferência interrompida</td>
+<td>O motor consulta a conversa. Se já estiver aberta, registra a transferência. Sem confirmação, não repete a abertura automaticamente.</td>
+</tr>
+<tr>
+<td>Resultado não comprovado</td>
+<td>O evento passa a <code>intervencao</code> e gera alerta em <strong>Operação</strong>. Confira a conversa e, se houve ação, o protocolo no sistema de destino antes de agir.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="persistencia-do-turno">Persistência do turno<a class="headerlink" href="#persistencia-do-turno" title="Permanent link">&para;</a></h2>
+<p>O motor associa a memória ao contato <strong>naquela caixa</strong>. Duas conversas desse contato podem compartilhar contexto, mas não compartilham a confirmação de uma ação. O Copiloto e a identificação de novos atendimentos para o Fraus distinguem cada conversa. A telemetria separa modelo, provedor, uso de reserva, latência e tokens informados ou estimados.</p>
+<p>Ao terminar ou marcar intervenção, o motor remove o conteúdo do evento da fila. Isso não apaga o histórico nem o original no Painel. <a href="../apis-e-dados/">APIs e dados</a> explica a retenção e o que pode seguir para o Fraus.</p>
+<h2 id="o-que-nao-acontece-em-background">O que não acontece em background<a class="headerlink" href="#o-que-nao-acontece-em-background" title="Permanent link">&para;</a></h2>
+<p>O aceite não dispara uma repetição indefinida. O worker não recupera por conta própria uma ação de efeito incerto. As sondas não simulam um cliente nem provam que o canal entregou uma mensagem. Para investigar, use o <a href="../../produto/diagnostico/">guia de diagnóstico</a>.</p>
+<p>Nos <strong>canais nativos</strong>, não há a fila de eventos do Painel. O Telegram direto entrega o update ao motor, que valida o segredo, elimina repetições e responde pela API do Telegram. O Webchat nativo faz pedidos HTTP com origem e sessão do visitante; durante o atendimento humano, consulta novas respostas por cursor. Nesses canais, a transferência abre um atendimento do motor, não uma conversa no TARS Painel. Veja o <a href="../../produto/nativo/">painel nativo</a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Voltar para o topo
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "navigation.indexes", "content.code.copy", "content.code.annotate", "search.suggest", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado para \u00e1rea de transfer\u00eancia", "clipboard.copy": "Copiar para \u00e1rea de transfer\u00eancia", "search.result.more.one": "mais 1 nesta p\u00e1gina", "search.result.more.other": "# mais nesta p\u00e1gina", "search.result.none": "Nenhum documento encontrado", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Digite para iniciar a busca", "search.result.term.missing": "Ausente", "select.version": "Selecione a vers\u00e3o"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
