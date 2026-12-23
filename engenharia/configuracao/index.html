@@ -1,0 +1,2317 @@
+
+<!doctype html>
+<html lang="pt" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Configure uma equipe, atenda clientes, publique assistentes de IA e acompanhe os resultados no TARS Painel.">
+      
+      
+        <meta name="author" content="TARS">
+      
+      
+        <link rel="canonical" href="https://joao-tavares0312.github.io/tars-docs/engenharia/configuracao/">
+      
+      
+        <link rel="prev" href="../apis-e-dados/">
+      
+      
+        <link rel="next" href="../producao/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/tars-mark.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Configuração dos serviços - TARS · Manual de atendimento</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="deep-orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#referencia-de-configuracao" class="md-skip">
+          Pular para conteúdo
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabeçalho">
+    <a href="../.." title="TARS · Manual de atendimento" class="md-header__button md-logo" aria-label="TARS · Manual de atendimento" data-md-component="logo">
+      
+  <img src="../../assets/tars-mark.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            TARS · Manual de atendimento
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Configuração dos serviços
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="deep-orange"  aria-label="Usar tema escuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Usar tema escuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="amber"  aria-label="Usar tema claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Usar tema claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Buscar" placeholder="Buscar" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Pesquisar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpar" aria-label="Limpar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando busca
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navegação" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="TARS · Manual de atendimento" class="md-nav__button md-logo" aria-label="TARS · Manual de atendimento" data-md-component="logo">
+      
+  <img src="../../assets/tars-mark.svg" alt="logo">
+
+    </a>
+    TARS · Manual de atendimento
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Início
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guia de usuário
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Guia de usuário
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/visao-geral/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Onde encontrar cada recurso
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/painel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Administrar a empresa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/atendimento/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atender e transferir conversas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/gestao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Acompanhar os resultados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../telas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Percurso em imagens
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/diagnostico/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resolver problemas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/recuperacao-conta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Recuperar o acesso
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Assistente de IA
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Assistente de IA
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/assistentes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Criar e ligar à caixa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/conhecimento/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Base de conhecimento
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/avaliacoes-publicacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testes antes de publicar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/publicacao-operacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Publicação, versões e operação
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Canais e integrações
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Canais e integrações
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/webchat/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chat no site
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/meta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    WhatsApp e validação de canais
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/telegram/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Telegram
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/fraus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fraus
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/ferramentas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ferramentas e ações
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/zendesk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zendesk
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/api-webhooks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API e webhooks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contas e limites
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Contas e limites
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/seguranca/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Segurança e privacidade
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../produto/nativo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Acesso direto ao motor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../estado/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Disponibilidade e pré-requisitos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Referência técnica
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Referência técnica
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../arquitetura/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arquitetura
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fluxo-mensagem/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fluxo de uma mensagem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apis-e-dados/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    APIs e dados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configuração dos serviços
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configuração dos serviços
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Índice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#enderecos-dos-dois-servicos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Endereços dos dois serviços
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#identidade-banco-e-chaves" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Identidade, banco e chaves
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#manutencao-das-paginas-do-motor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Manutenção das páginas do motor
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#operacao-no-painel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Operação no painel
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Operação no painel">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#autorizacao-para-usar-ia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Autorização para usar IA
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#limites-de-ia-e-concorrencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limites de IA e concorrência
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ajustes-feitos-pela-interface" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ajustes feitos pela interface
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#painel-processos-e-correio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Painel, processos e correio
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entrada-e-transicao-de-contas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Entrada e transição de contas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#opcoes-do-motor-nativo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Opções do motor nativo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Opções do motor nativo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#piloto-do-workers-ai-no-plano-free" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Piloto do Workers AI no plano Free
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#servidor-proprio-de-ia-para-o-atendimento-nativo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Servidor próprio de IA para o atendimento nativo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Servidor próprio de IA para o atendimento nativo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#capacidade-do-servidor-local" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Capacidade do servidor local
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#piloto-privado-na-oracle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Piloto privado na Oracle
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#requisitos-para-custo-zero" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limites externos e disponibilidade
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../producao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Instalação, atualização e restauração
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../escalar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Colocar à venda e crescer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../desenvolvimento/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Desenvolvimento
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../painel-local/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testar o Painel localmente
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lp-demo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Demonstração pública
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Índice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#enderecos-dos-dois-servicos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Endereços dos dois serviços
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#identidade-banco-e-chaves" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Identidade, banco e chaves
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#manutencao-das-paginas-do-motor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Manutenção das páginas do motor
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#operacao-no-painel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Operação no painel
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Operação no painel">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#autorizacao-para-usar-ia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Autorização para usar IA
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#limites-de-ia-e-concorrencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limites de IA e concorrência
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ajustes-feitos-pela-interface" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ajustes feitos pela interface
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#painel-processos-e-correio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Painel, processos e correio
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entrada-e-transicao-de-contas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Entrada e transição de contas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#opcoes-do-motor-nativo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Opções do motor nativo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Opções do motor nativo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#piloto-do-workers-ai-no-plano-free" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Piloto do Workers AI no plano Free
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#servidor-proprio-de-ia-para-o-atendimento-nativo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Servidor próprio de IA para o atendimento nativo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Servidor próprio de IA para o atendimento nativo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#capacidade-do-servidor-local" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Capacidade do servidor local
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#piloto-privado-na-oracle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Piloto privado na Oracle
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#requisitos-para-custo-zero" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Limites externos e disponibilidade
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="referencia-de-configuracao">Referência de configuração<a class="headerlink" href="#referencia-de-configuracao" title="Permanent link">&para;</a></h1>
+<p>Use esta página para identificar <strong>qual processo lê cada ajuste</strong>. A <a href="../producao/">instalação conjunta</a> já define vários deles a partir de um domínio e de segredos separados. Para executar os serviços em desenvolvimento, veja <a href="../desenvolvimento/">motor</a> e <a href="../painel-local/">TARS Painel</a>.</p>
+<p>Mantenha os valores reais no gerenciador de segredos da instalação. Não os inclua no site, no código do navegador, em capturas ou nos registros de suporte. Os exemplos de IDs abaixo são fictícios.</p>
+<h2 id="enderecos-dos-dois-servicos">Endereços dos dois serviços<a class="headerlink" href="#enderecos-dos-dois-servicos" title="Permanent link">&para;</a></h2>
+<p>O navegador precisa alcançar os dois endereços públicos por HTTPS. Use subdomínios do mesmo site: a sessão do motor usa <code>SameSite=Lax</code>. Endereços internos de contêineres não servem como origem do navegador.</p>
+<table>
+<thead>
+<tr>
+<th>Parâmetro</th>
+<th>Quem lê</th>
+<th>O que deve identificar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>DOMINIO</code></td>
+<td>Compose e proxy</td>
+<td>Domínio-base, sem protocolo nem caminho. A instalação conjunta deriva os subdomínios <code>atendimento</code> e <code>ia</code>.</td>
+</tr>
+<tr>
+<td><code>FRONTEND_URL</code></td>
+<td>Painel</td>
+<td>Endereço público do Painel, usado também nos links que ele gera.</td>
+</tr>
+<tr>
+<td><code>TARS_PAINEL_URL_PUBLICA</code></td>
+<td>Motor</td>
+<td>A mesma origem pública do Painel, com esquema, host e porta corretos. Autoriza o quadro embutido, o contexto do Copiloto e a origem pública dos anexos.</td>
+</tr>
+<tr>
+<td><code>TARS_PAINEL_URL</code></td>
+<td>Motor</td>
+<td>Endereço do Painel acessível pelo servidor do motor. Usado para a API e para baixar anexos. Não precisa ser o endereço público.</td>
+</tr>
+<tr>
+<td><code>TARS_URL</code></td>
+<td>Painel</td>
+<td>Endereço público do motor que o navegador abre em <strong>Assistente de IA</strong>.</td>
+</tr>
+<tr>
+<td><code>TARS_PUBLIC_URL</code></td>
+<td>Motor</td>
+<td>Endereço público do motor. Usado pela aba Copiloto, pelos links de e-mail nativos e como base para webhooks. Deve corresponder a <code>TARS_URL</code> do Painel.</td>
+</tr>
+<tr>
+<td><code>TARS_URL_INTERNA</code></td>
+<td>Motor e Painel</td>
+<td>Base do motor para o webhook do bot. O motor monta o destino e o Painel reconhece a rota específica do TARS por essa base. Sem a variável, usam respectivamente <code>TARS_PUBLIC_URL</code> e <code>TARS_URL</code>.</td>
+</tr>
+<tr>
+<td><code>TARS_INTERNAL_URL</code></td>
+<td>Worker e sondas</td>
+<td>Endereço do motor acessível pela rede de serviço para processamento e verificações. Não é o endereço do webhook do bot.</td>
+</tr>
+</tbody>
+</table>
+<p>O site usa <code>TARS_PUBLIC_URL</code> para os links de compartilhamento. Configure apenas a origem HTTPS do domínio público, sem caminho, credenciais ou parâmetros. Confira <code>/sitemap.xml</code> e <code>/robots.txt</code> depois de reiniciar o motor. Sem domínio configurado ou em <code>localhost</code>, o site fica fora da indexação. O mapa inclui apenas início, apresentação institucional, contato, ajuda e demonstração. Minutas e áreas de acesso não entram nas buscas. A proteção dos dados continua a cargo da autenticação e das permissões.</p>
+<div class="admonition warning">
+<p class="admonition-title">Dois nomes parecidos, funções diferentes</p>
+<p><code>TARS_URL_INTERNA</code> é o destino dos eventos do <strong>Painel</strong>. Apesar do nome, na instalação conjunta é o endereço HTTPS público do motor: o Painel mantém <code>SAFE_FETCH_ALLOW_PRIVATE_NETWORK=false</code>. Já <code>TARS_INTERNAL_URL</code> é o caminho privado do <strong>worker e das sondas</strong>. O proxy bloqueia as rotas internas em acesso público. Não desative a proteção de rede para corrigir um endereço incorreto.</p>
+</div>
+<p>Se as bases do webhook divergirem, o Painel pode tratar o bot como uma integração genérica, sem os filtros e o tratamento de falha específicos do TARS. O endereço fica associado ao bot quando ele é criado. Ao mudar o domínio, confira também os destinos já cadastrados. Não presuma que alterar uma variável reescreva vínculos existentes.</p>
+<h2 id="identidade-banco-e-chaves">Identidade, banco e chaves<a class="headerlink" href="#identidade-banco-e-chaves" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Parâmetro</th>
+<th>Quem lê</th>
+<th>Função</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>TARS_PROPRIETARIO_ID</code></td>
+<td>Motor</td>
+<td>ID de uma única conta nativa para <a href="../../produto/nativo/#administracao-da-plataforma">Administração</a>. Sem valor, a área permanece fechada. Use o campo <code>id</code> de <code>/api/auth/eu</code> na sessão da própria conta, nunca e-mail ou ID de empresa. Exige <code>TARS_PUBLIC_URL</code> correspondente à origem de acesso para confirmar ações.</td>
+</tr>
+<tr>
+<td><code>TARS_SEGREDO_COMPARTILHADO</code></td>
+<td>Motor e Painel</td>
+<td>Mesmo segredo, com pelo menos 32 caracteres. Assina o passe e o pedido de credencial de administração. Ausência, valor curto ou divergência impede a entrada pela ponte.</td>
+</tr>
+<tr>
+<td><code>TARS_ENCRYPTION_KEY</code></td>
+<td>Motor</td>
+<td>Chave de 32 <strong>bytes</strong> codificada em Base64 para o cofre AES-256-GCM. Protege, entre outros dados, tokens de bot e de administração, chaves do Fraus e segredos de webhooks de saída.</td>
+</tr>
+<tr>
+<td><code>SECRET_KEY_BASE</code></td>
+<td>Painel</td>
+<td>Segredo da aplicação Rails. É independente da chave do cofre e do segredo compartilhado.</td>
+</tr>
+<tr>
+<td><code>CRON_SECRET</code></td>
+<td>Motor, worker e sondas</td>
+<td>Segredo comum a esses processos para autenticar as chamadas internas. Não é uma chave da API REST.</td>
+</tr>
+<tr>
+<td><code>DATABASE_URL</code></td>
+<td>Motor e migração do motor</td>
+<td>Conexão PostgreSQL do motor. O Compose usa o banco próprio, diretamente. Em execução serverless com Supavisor, use o pool em modo transação, porta 6543. O cliente usa <code>prepare: false</code>.</td>
+</tr>
+<tr>
+<td><code>TARS_DB_CONEXOES</code></td>
+<td>Motor</td>
+<td>Conexões com o banco por processo, de 1 a 100. Vazio: 1 na Vercel e 10 em servidor próprio. Veja <a href="../escalar/">Crescer</a>.</td>
+</tr>
+<tr>
+<td><code>POSTGRES_HOST</code>, <code>POSTGRES_DATABASE</code>, <code>POSTGRES_USERNAME</code>, <code>POSTGRES_PASSWORD</code></td>
+<td>Painel, Sidekiq e migração do Painel</td>
+<td>Banco do Painel, com usuário diferente do motor.</td>
+</tr>
+<tr>
+<td><code>REDIS_URL</code></td>
+<td>Painel e Sidekiq</td>
+<td>Redis das tarefas do Painel. Não substitui a fila PostgreSQL do motor.</td>
+</tr>
+<tr>
+<td><code>SENHA_POSTGRES</code>, <code>SENHA_TARS</code>, <code>SENHA_PAINEL</code>, <code>SENHA_REDIS</code></td>
+<td>Compose</td>
+<td>Segredos distintos usados para preparar os serviços e montar as respectivas conexões. Não são senhas de usuários da interface.</td>
+</tr>
+</tbody>
+</table>
+<p>O passe vale 60 segundos e só pode ser usado uma vez. Os pedidos assinados entre servidores têm tolerância de cinco minutos no relógio. Mantenha a hora dos serviços sincronizada. Para os eventos, o Painel usa <strong>o segredo do próprio bot</strong>, não <code>TARS_SEGREDO_COMPARTILHADO</code>. Veja <a href="../apis-e-dados/">APIs e dados</a>.</p>
+<div class="admonition danger">
+<p class="admonition-title">Restauração depende das chaves</p>
+<p>Trocar <code>TARS_ENCRYPTION_KEY</code> sem recifrar as credenciais torna os valores salvos ilegíveis. A chave também participa da geração dos identificadores enviados ao Fraus; alterá-la pode criar outra identidade para o mesmo atendimento. Preserve os segredos com controle de acesso separado dos backups e siga o <a href="../producao/">guia de restauração</a>.</p>
+</div>
+<h2 id="manutencao-das-paginas-do-motor">Manutenção das páginas do motor<a class="headerlink" href="#manutencao-das-paginas-do-motor" title="Permanent link">&para;</a></h2>
+<p>Defina <code>TARS_MANUTENCAO</code> no ambiente do processo web do motor e reinicie-o. Use <code>1</code> para manutenção planejada ou <code>indisponivel</code> para uma interrupção temporária. Para voltar ao normal, remova a variável e reinicie o processo. No Compose, repasse a variável ao serviço e recrie o contêiner.</p>
+<p>As páginas respondem com HTTP <code>503</code>, sem cache, e indicam nova tentativa após 60 segundos (<code>Retry-After</code>). Esse intervalo não é uma previsão de retorno. O aviso não bloqueia as APIs, a entrada pelo Painel nem as telas embutidas em <code>/painel</code> e <code>/painel-app</code>. Não use esse modo para interromper o processamento de mensagens ou restringir acesso.</p>
+<h2 id="operacao-no-painel">Operação no painel<a class="headerlink" href="#operacao-no-painel" title="Permanent link">&para;</a></h2>
+<h3 id="autorizacao-para-usar-ia">Autorização para usar IA<a class="headerlink" href="#autorizacao-para-usar-ia" title="Permanent link">&para;</a></h3>
+<p>A autorização é por <strong>número da conta do Painel</strong>. Não use o ID da caixa, da conversa, do usuário ou do assistente. Registre a autorização para cada destino antes de incluí-lo. A presença de uma chave no servidor, sozinha, não autoriza uma conta do Painel.</p>
+<table>
+<thead>
+<tr>
+<th>Parâmetro do motor</th>
+<th>Efeito no Painel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GROQ_API_KEY</code></td>
+<td>Credencial do provedor principal. O assistente precisa estar publicado em seleção automática ou Groq para ligar uma caixa.</td>
+</tr>
+<tr>
+<td><code>TARS_CONTAS_GROQ</code></td>
+<td>IDs autorizados na Groq, separados por vírgulas. Lista vazia não autoriza ninguém. <code>*</code> não é curinga.</td>
+</tr>
+<tr>
+<td><code>GOOGLE_API_KEY</code></td>
+<td>Credencial opcional para reserva de texto. Não substitui uma chave principal ausente.</td>
+</tr>
+<tr>
+<td><code>TARS_CONTAS_GOOGLE</code></td>
+<td>IDs que também autorizaram o Google para texto. Uma conta que aparece só aqui não pode ativar uma caixa.</td>
+</tr>
+<tr>
+<td><code>TARS_ENABLE_PROVIDER_FALLBACK</code></td>
+<td>Desligado por padrão. Apenas <code>true</code> habilita a reserva Groq → Google, com as duas credenciais e autorização da conta para os dois destinos.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Exemplo:</strong> com <code>TARS_CONTAS_GROQ=12,34</code> e <code>TARS_CONTAS_GOOGLE=34</code>, ambas as contas podem usar a Groq se houver credencial. Só a conta 34 pode usar a reserva, e apenas com a opção ligada e a chave Google configurada. Publicar uma configuração com outro provedor não concede permissão para ativá-lo no Painel.</p>
+<p>A reserva cobre texto, não o arquivo de imagem nem as chamadas de ferramentas. Na interpretação visual de uma mensagem do Painel, a imagem vai à Groq. A descrição resultante pode integrar o contexto textual. Se habilitar o mascaramento de dados pessoais nas regras, confira também as exceções por canal. A máscara de texto para inferência não anonimiza anexos, histórico, argumentos enviados à ferramenta nem o conteúdo enviado ao Fraus.</p>
+<h3 id="limites-de-ia-e-concorrencia">Limites de IA e concorrência<a class="headerlink" href="#limites-de-ia-e-concorrencia" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Parâmetro</th>
+<th>Quem lê</th>
+<th>Regra</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>TARS_INFERENCIAS_DIA</code></td>
+<td>Motor</td>
+<td>Teto diário padrão de turnos de IA por conta. Use inteiro positivo. Sem teto válido para a conta, o atendimento automático que precisa de IA passa à equipe.</td>
+</tr>
+<tr>
+<td><code>TARS_INFERENCIAS_CONTAS</code></td>
+<td>Motor</td>
+<td>Objeto JSON com exceções por número da conta. Exemplo: <code>{"12":80,"34":0}</code>. A conta 12 tem teto de 80 turnos; a 34 fica sem IA. As demais usam o padrão.</td>
+</tr>
+<tr>
+<td><code>TARS_PRECOS_IA_USD</code></td>
+<td>Motor</td>
+<td>Opcional. Preços em dólares por milhão de tokens, por <code>provedor/modelo</code>. Exemplo fictício: <code>{"teste/modelo":{"entrada":2,"saida":5}}</code>. Use números não negativos, inclusive zero se o preço for de fato zero. A estimativa usa os preços atuais. Sem preço conhecido ou com contagem incompleta, não exibe um total. Não interfere no atendimento.</td>
+</tr>
+<tr>
+<td><code>TARS_PAINEL_POR_CONTA</code></td>
+<td>Motor</td>
+<td>Máximo de conversas em processamento simultâneo por conta. Inteiro positivo, padrão 2. Eventos da mesma conversa aguardam a vez.</td>
+</tr>
+<tr>
+<td><code>TARS_WORKER_CONCURRENCY</code></td>
+<td>Worker</td>
+<td>Total de vagas por processo do worker, somando as contas. Inteiro positivo, padrão 4.</td>
+</tr>
+<tr>
+<td><code>TARS_WORKER_EXTERNO</code></td>
+<td>Motor</td>
+<td>Com <code>true</code>, usado na instalação conjunta, só o worker aciona o consumo da fila. Sem isso, o motor também tenta processar eventos após o aceite de um evento novo.</td>
+</tr>
+</tbody>
+</table>
+<p>O motor reserva o turno tanto no limite do assistente quanto no da conta. A reserva também se aplica às sugestões do Copiloto. Número de turnos, quantidade de mensagens, chamadas ao provedor e tokens são medidas diferentes. As exceções de <strong>Regras de atendimento</strong> podem mudar os limites de mensagens; elas não ampliam o orçamento da conta. A concorrência controla quantas conversas avançam ao mesmo tempo, não quantas podem ser atendidas por dia.</p>
+<p>Com worker externo, o motor pode continuar aceitando eventos mesmo se o worker parar. As mensagens ficam na fila. O agendador é outro processo: na instalação conjunta, espera uma hora entre execuções das sondas. Ele não substitui o worker. Veja <a href="../fluxo-mensagem/">fluxo e recuperação</a>.</p>
+<h3 id="ajustes-feitos-pela-interface">Ajustes feitos pela interface<a class="headerlink" href="#ajustes-feitos-pela-interface" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Configurações → Caixas de entrada</strong>, no Painel: canais e widget do site. Não duplique a conexão no motor. Confira a <a href="../../integracoes/meta/">homologação dos canais</a>.</li>
+<li><strong>Assistente de IA → Assistentes</strong>: publique e depois ligue a caixa. Para alterar uma exceção de Site, Telegram ou WhatsApp, salve e publique novamente. A regra vem do tipo de caixa, não de um parâmetro escolhido pelo visitante.</li>
+<li><strong>Assistentes → Fraus</strong>: o administrador informa o destino HTTPS e a chave da fonte por assistente. Salvar já pode transmitir conversas recentes. O Fraus é externo à instalação conjunta; a autorização de IA não autoriza esse envio. Veja <a href="../apis-e-dados/">dados enviados e sincronização</a>.</li>
+</ul>
+<h2 id="painel-processos-e-correio">Painel, processos e correio<a class="headerlink" href="#painel-processos-e-correio" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Parâmetro</th>
+<th>Papel na instalação conjunta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>IMAGEM_PAINEL</code>, <code>IMAGEM_TARS</code></td>
+<td>Selecionam versões das duas aplicações. A imagem do Painel precisa incluir a integração TARS; uma imagem genérica do Chatwoot não fornece o passe nem a entrega específica.</td>
+</tr>
+<tr>
+<td><code>ENABLE_ACCOUNT_SIGNUP</code>, <code>DEFAULT_LOCALE</code></td>
+<td>O Painel vem com cadastro público desativado e idioma padrão <code>pt_BR</code>. Isso não configura o cadastro nativo do motor.</td>
+</tr>
+<tr>
+<td><code>ACTIVE_STORAGE_SERVICE</code></td>
+<td>A instalação usa armazenamento local persistente compartilhado por Rails e Sidekiq para arquivos do Painel.</td>
+</tr>
+<tr>
+<td><code>MAILER_SENDER_EMAIL</code>, <code>SMTP_ADDRESS</code>, <code>SMTP_USERNAME</code>, <code>SMTP_PASSWORD</code></td>
+<td>Remetente e acesso ao servidor de correio do Painel. São exigidos pelo Compose para convites e outras mensagens da conta.</td>
+</tr>
+<tr>
+<td><code>SMTP_PORT</code>, <code>SMTP_AUTHENTICATION</code>, <code>SMTP_DOMAIN</code></td>
+<td>O Compose assume porta 465, autenticação <code>login</code> e o domínio da instalação. Usa TLS direto com validação de certificado, não STARTTLS.</td>
+</tr>
+<tr>
+<td><code>RESEND_API_KEY</code>, <code>EMAIL_REMETENTE</code></td>
+<td>No <strong>motor</strong>, habilitam verificação e recuperação por e-mail de contas nativas. Sem ambos, o pedido de recuperação por e-mail retorna <code>503</code>. Não substituem o SMTP do Painel.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="entrada-e-transicao-de-contas">Entrada e transição de contas<a class="headerlink" href="#entrada-e-transicao-de-contas" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Painel:</strong> a operação prepara a empresa e convida um administrador <strong>da conta</strong>, nunca um SuperAdmin. Ele convida os agentes no Painel, com papel de atendente, e os vincula às caixas certas. <code>TARS_PAINEL_URL_PUBLICA</code> deve ser a origem HTTPS da instalação, sem caminho ou parâmetros. HTTP só em loopback local. O Painel usa o próprio SMTP, senha, segundo fator e sessão. O menu <strong>Assistente de IA</strong> troca um passe de uso único por uma sessão do motor de até 8 horas, vinculada à conta, ao usuário e ao papel do Painel. Sair do motor não encerra a sessão Rails.</li>
+<li><strong>Acesso direto:</strong> o motor mantém o identificador, senha, segundo fator, assistentes e permissões das contas anteriores. A sessão nativa dura até 30 dias. Os dois acessos ao motor usam o mesmo cookie <code>tars.session</code>; entrar de outra forma no mesmo navegador substitui o acesso ativo. Use perfis separados para operar os dois ao mesmo tempo. Não associe cadastros pelo e-mail nem copie senhas ou códigos entre sistemas.</li>
+<li><strong>Antes de fechar o cadastro:</strong> confira os titulares e os convites pendentes do motor. Se houver assistentes sem titular e sem conta do Painel, mantenha-os isolados até confirmar a propriedade e atribuir cada um individualmente. Não há transferência automática no cadastro. Para migrar uma equipe, prepare a conta e os convites no Painel, valide acesso, caixas e papéis com dois agentes e teste o login único antes de retirar acessos antigos. Não apague contas nem revogue sessões durante a transição.</li>
+<li><strong>Novas contas do motor:</strong> por padrão, apenas por convite nativo válido, no e-mail indicado. Em instalação independente que precisa manter cadastro livre, defina <code>TARS_CADASTRO_NATIVO=aberto</code> no processo do motor e reinicie. Remova a variável para voltar a exigir convite. Isso não altera o login de usuários existentes, o cadastro Rails nem o fluxo de demonstração.</li>
+</ul>
+<h2 id="opcoes-do-motor-nativo">Opções do motor nativo<a class="headerlink" href="#opcoes-do-motor-nativo" title="Permanent link">&para;</a></h2>
+<p>Estas opções descrevem o motor quando configurado separadamente. O Compose conjunto só repassa ao processo as variáveis previstas na definição de cada serviço. Incluir um nome no arquivo de parâmetros do Compose não basta para fazê-lo chegar à aplicação.</p>
+<table>
+<thead>
+<tr>
+<th>Nome</th>
+<th>Uso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GROQ_API_KEY</code>, <code>GOOGLE_API_KEY</code></td>
+<td>Provedores de texto e interpretação visual. Nos canais diretos sem destino dedicado, a seleção automática de texto segue a ordem Groq, Google e NVIDIA.</td>
+</tr>
+<tr>
+<td><code>CLOUDFLARE_ACCOUNT_ID</code>, <code>CLOUDFLARE_API_TOKEN</code>, <code>TARS_CLOUDFLARE_FREE_INSTANCIA</code></td>
+<td>Piloto de texto isolado em um assistente nativo. As credenciais sozinhas não habilitam a Cloudflare.</td>
+</tr>
+<tr>
+<td><code>NVIDIA_API_KEY</code></td>
+<td>Habilita o adaptador NVIDIA no motor nativo. Não é um provedor de reserva para caixas do Painel.</td>
+</tr>
+<tr>
+<td><code>GOOGLE_VISION_MODEL</code>, <code>GROQ_VISION_MODEL</code></td>
+<td>Selecionam modelos de interpretação visual. Sem conta do Painel, o motor usa Google se houver chave e, na ausência dela, Groq. No Painel, a interpretação de imagens do cliente fica na Groq.</td>
+</tr>
+<tr>
+<td><code>TARS_ENABLE_PROVIDER_FALLBACK</code></td>
+<td>Também afeta o motor nativo. A única troca entre provedores é de Groq para Google; as listas de contas do Painel não limitam instâncias nativas sem conta vinculada.</td>
+</tr>
+<tr>
+<td><code>TARS_DEMO_ID</code></td>
+<td>Identifica o assistente da <a href="../lp-demo/">demonstração pública</a>. Exige Webchat ativo e modo de demonstração. Sem configuração válida, a página não oferece esse chat.</td>
+</tr>
+<tr>
+<td><code>TARS_PUBLIC_URL</code></td>
+<td>Base HTTPS para o webhook do Telegram direto e os links do motor. Na ausência dela, a criação do webhook direto considera <code>VERCEL_PROJECT_PRODUCTION_URL</code> e depois a origem do pedido.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="piloto-do-workers-ai-no-plano-free">Piloto do Workers AI no plano Free<a class="headerlink" href="#piloto-do-workers-ai-no-plano-free" title="Permanent link">&para;</a></h3>
+<p>A Cloudflare processa as mensagens. Não é o Qwen do servidor próprio. Use <strong>uma conta dedicada sem assinaturas</strong>. Confirme no painel da Cloudflare que o plano de <strong>Workers</strong> é <strong>Free</strong> (não o plano de um domínio). Não habilite Workers Paid, créditos ou faturamento unificado. O limite financeiro é o <a href="https://developers.cloudflare.com/workers-ai/platform/pricing/">bloqueio do plano Free</a>, não uma estimativa de tokens no TARS.</p>
+<ol>
+<li>Em ambiente isolado, escolha um assistente nativo de teste sem chave própria ou herdada, sem servidor local e sem ferramentas. Em <strong>Identidade → Motor de IA</strong>, use <strong>Cloudflare → Modelo padrão</strong> ou <strong>Automático</strong>.</li>
+<li>Configure no servidor o ID da conta e um <a href="https://developers.cloudflare.com/workers-ai/get-started/rest-api/">token limitado à conta</a> com Workers AI (leitura e edição) e permissão de leitura de assinaturas. Nunca compartilhe a chave no chat. Só depois de conferir o plano, defina <code>TARS_CLOUDFLARE_FREE_INSTANCIA</code> com o ID exato do assistente e reinicie o serviço.</li>
+<li>Teste uma pergunta sintética e confira o uso em <strong>Operação</strong> e no painel Workers AI. Uma resposta pode envolver mais de uma chamada. A franquia é da conta inteira. Não use esse assistente em canais reais antes de validar custo, autorização e qualidade.</li>
+</ol>
+<p>O piloto aceita apenas o Gemma 4 26B-A4B. Antes de gerar texto, consulta as assinaturas sem cache. Qualquer assinatura (mesmo de outro serviço), consulta negada ou inconclusiva bloqueia a geração. A lista vazia é uma proteção adicional, não uma certificação do plano. A cota esgotada não aciona outro modelo ou provedor. Não há visão, ferramentas ou classificador externo nesse modo. O atendimento humano continua disponível.</p>
+<p>Para encerrar, pause o assistente de teste antes de remover as três variáveis. Reinicie a aplicação. Em Automático, retirar a restrição permite novamente os provedores normais da plataforma.</p>
+<h3 id="servidor-proprio-de-ia-para-o-atendimento-nativo">Servidor próprio de IA para o atendimento nativo<a class="headerlink" href="#servidor-proprio-de-ia-para-o-atendimento-nativo" title="Permanent link">&para;</a></h3>
+<p>O operador pode trocar a IA de texto gerenciada por um servidor compatível com Chat Completions (por exemplo, <code>llama-server</code>). Quem escolheu <a href="../../produto/nativo/#ia-do-assistente">chave própria</a> ou segue o padrão de uma empresa com chave Groq continua na Groq, sem reserva. A política do Painel integrado não muda.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>TARS_IA_LOCAL_URL=http://127.0.0.1:8080/v1/chat/completions
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>TARS_IA_LOCAL_MODELO=nome-do-modelo-servido
+</code></pre></div>
+<p>Use a URL completa, sem parâmetros, credenciais ou redirecionamentos. Fora da própria máquina, HTTPS e <code>TARS_IA_LOCAL_TOKEN</code> (Bearer) são obrigatórios. Restrinja o acesso ao servidor. Na Vercel, <code>127.0.0.1</code> <strong>não</strong> é o computador do operador. O modelo precisa rodar em outro serviço acessível à aplicação.</p>
+<p>A configuração vale para todos os assistentes nativos que usam a IA do TARS, inclusive pessoais. Ela substitui o modelo selecionado no assistente. Não há reserva na nuvem, análise visual nem Prompt Guard externo nesse modo. A verificação local de instruções escondidas continua ativa. Ações exigem um modelo e servidor que suportem chamadas de ferramentas. Teste com dados sintéticos antes de habilitar canais. Configuração incompleta ou servidor indisponível interrompem a IA, não o atendimento humano. Para voltar à política anterior, remova as três variáveis e reinicie a aplicação.</p>
+<p>Quantização reduz o espaço usado por peso, não garante precisão idêntica. Meça tempo, memória, fidelidade às fontes e recusa de perguntas sem cobertura. Hospedagem, energia e operação continuam tendo custo.</p>
+<p>No chat local com base publicada, se a busca não retornar trechos e não houver ferramentas disponíveis, o TARS oferece atendimento humano em vez de gerar uma resposta sem fonte. Saudações e agradecimentos reconhecidos continuam no modelo. A resposta fixa fica no histórico como <code>regra</code> / <code>busca_vazia</code>, sem consumo de geração; uma reescrita de busca anterior pode ter consumido tokens. Se a busca retornar trechos, ainda é necessário validar a resposta gerada.</p>
+<h4 id="capacidade-do-servidor-local">Capacidade do servidor local<a class="headerlink" href="#capacidade-do-servidor-local" title="Permanent link">&para;</a></h4>
+<p>Para comparar duas conversas simultâneas em CPU com Qwen3 e <code>llama-server</code>, um ponto de partida é:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>llama-server<span class="w"> </span>-m<span class="w"> </span><span class="s2">"</span><span class="nv">$GGUF</span><span class="s2">"</span><span class="w"> </span>--alias<span class="w"> </span>nome-do-modelo-servido<span class="w"> </span>--host<span class="w"> </span><span class="m">127</span>.0.0.1<span class="w"> </span>--port<span class="w"> </span><span class="m">8080</span><span class="w"> </span><span class="se">\</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span>-ngl<span class="w"> </span><span class="m">0</span><span class="w"> </span>-t<span class="w"> </span><span class="m">4</span><span class="w"> </span>-tb<span class="w"> </span><span class="m">4</span><span class="w"> </span>-np<span class="w"> </span><span class="m">2</span><span class="w"> </span>-c<span class="w"> </span><span class="m">8192</span><span class="w"> </span>-fa<span class="w"> </span>on<span class="w"> </span>--reasoning<span class="w"> </span>off<span class="w"> </span>--no-webui
+</code></pre></div>
+<p>São duas vagas de 4.096 tokens, contando instruções, documentos, histórico e resposta. Verifique a janela no log e ajuste-a para a sua base. Duas vagas dividem CPU e memória. Confira a compatibilidade das opções com a versão do servidor e com o modelo. Desligar o raciocínio é uma opção de execução, não uma garantia de precisão.</p>
+<p>O chat local sem ferramentas usa instruções mais curtas e referências numeradas por pedido. O TARS recupera as referências completas antes de conferir a resposta. Não compartilha respostas entre clientes. O servidor pode reaproveitar o processamento de um prefixo idêntico. Avalie com o modelo recém-iniciado e após o aquecimento, com perguntas diferentes. O limite de 25 segundos por chamada inclui a fila. Confira a entrega ao cliente, a fonte, a versão publicada e a recusa sem cobertura. Não habilite o canal se o servidor só atende dentro do limite quando está ocioso.</p>
+<h4 id="piloto-privado-na-oracle">Piloto privado na Oracle<a class="headerlink" href="#piloto-privado-na-oracle" title="Permanent link">&para;</a></h4>
+<p>Para uma VM <strong>nova e exclusiva</strong>, Ubuntu 24.04 ARM64, use <code>scripts/ia-oracle.sh</code> como script de inicialização (<em>user data</em>). Antes de criar a VM, confira a <a href="https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm#compute">franquia atual</a>, consumo total, região e capacidade. O perfil usa 2 OCPUs, 12 GB de RAM e disco de 50 GB. Não é necessário liberar a porta 8080.</p>
+<p>O script baixa versões fixas do <code>llama-server</code> e Qwen3 1,7B Q8_0, confere os arquivos e cria uma chave somente na VM. O serviço aceita chamadas locais com autenticação. A inicialização testa uma chamada sem chave e uma pergunta sintética com chave. A VM aparecer como em execução não comprova que o modelo respondeu.</p>
+<p>Na VM, confira <code>cloud-init status --wait</code>, <code>systemctl status tars-ia</code> e o resultado em <code>/var/log/cloud-init-output.log</code>. Em caso de falha, examine <code>journalctl -u tars-ia</code>. O script não substitui uma instalação anterior. Para parar o piloto e impedir o início automático, use <code>sudo systemctl disable --now tars-ia</code>. Isso não libera a VM nem seu disco.</p>
+<p>Para testar de uma estação autorizada, encaminhe uma porta local por SSH até <code>127.0.0.1:8080</code> da VM. Use o modelo <code>qwen3-1.7b-q8_0</code> e forneça o conteúdo de <code>/opt/tars-ia/token</code> por canal seguro somente ao processo de teste. Não cole a chave em chats ou logs. O piloto não configura a Vercel. Antes de qualquer ativação, valide o acesso protegido, a latência e as respostas na aplicação com dados de teste.</p>
+<h3 id="requisitos-para-custo-zero">Limites externos e disponibilidade<a class="headerlink" href="#requisitos-para-custo-zero" title="Permanent link">&para;</a></h3>
+<p>O motor não consulta o plano de cobrança associado às chaves. A reserva pode enviar o contexto a outro destino e gerar consumo adicional. Nenhum teto local garante gratuidade ou disponibilidade do provedor. Confira o <a href="../../estado/">estado das homologações</a> e use o <a href="../../produto/diagnostico/">guia de diagnóstico</a> para distinguir falha de sessão, fila, provedor e canal.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Voltar para o topo
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "navigation.indexes", "content.code.copy", "content.code.annotate", "search.suggest", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado para \u00e1rea de transfer\u00eancia", "clipboard.copy": "Copiar para \u00e1rea de transfer\u00eancia", "search.result.more.one": "mais 1 nesta p\u00e1gina", "search.result.more.other": "# mais nesta p\u00e1gina", "search.result.none": "Nenhum documento encontrado", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Digite para iniciar a busca", "search.result.term.missing": "Ausente", "select.version": "Selecione a vers\u00e3o"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,2439 @@
+
+<!doctype html>
+<html lang="pt" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Configure uma equipe, atenda clientes, publique assistentes de IA e acompanhe os resultados no TARS Painel.">
+      
+      
+        <meta name="author" content="TARS">
+      
+      
+        <link rel="canonical" href="https://joao-tavares0312.github.io/tars-docs/produto/nativo/">
+      
+      
+        <link rel="prev" href="../seguranca/">
+      
+      
+        <link rel="next" href="../../estado/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/tars-mark.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Acesso direto ao motor - TARS · Manual de atendimento</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="deep-orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#painel-nativo-acesso-direto-a-painel" class="md-skip">
+          Pular para conteúdo
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabeçalho">
+    <a href="../.." title="TARS · Manual de atendimento" class="md-header__button md-logo" aria-label="TARS · Manual de atendimento" data-md-component="logo">
+      
+  <img src="../../assets/tars-mark.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            TARS · Manual de atendimento
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Acesso direto ao motor
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="deep-orange"  aria-label="Usar tema escuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Usar tema escuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="amber"  aria-label="Usar tema claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Usar tema claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Buscar" placeholder="Buscar" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Pesquisar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpar" aria-label="Limpar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando busca
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navegação" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="TARS · Manual de atendimento" class="md-nav__button md-logo" aria-label="TARS · Manual de atendimento" data-md-component="logo">
+      
+  <img src="../../assets/tars-mark.svg" alt="logo">
+
+    </a>
+    TARS · Manual de atendimento
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Início
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guia de usuário
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Guia de usuário
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../visao-geral/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Onde encontrar cada recurso
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../painel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Administrar a empresa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../atendimento/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atender e transferir conversas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gestao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Acompanhar os resultados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../telas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Percurso em imagens
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../diagnostico/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resolver problemas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../recuperacao-conta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Recuperar o acesso
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Assistente de IA
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Assistente de IA
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../assistentes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Criar e ligar à caixa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../conhecimento/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Base de conhecimento
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../avaliacoes-publicacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testes antes de publicar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../publicacao-operacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Publicação, versões e operação
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Canais e integrações
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Canais e integrações
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/webchat/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chat no site
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/meta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    WhatsApp e validação de canais
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/telegram/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Telegram
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/fraus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fraus
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/ferramentas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ferramentas e ações
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/zendesk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Zendesk
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../integracoes/api-webhooks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API e webhooks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contas e limites
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Contas e limites
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../seguranca/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Segurança e privacidade
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Acesso direto ao motor
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Acesso direto ao motor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Índice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#acesso-e-contas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acesso e contas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#para-quem-e" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Para quem é
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#o-menu-organizado-pela-sua-rotina" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        O menu, organizado pela sua rotina
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#administracao-da-plataforma" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Administração da plataforma
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ir-direto-a-um-cliente-ou-a-uma-area" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ir direto a um cliente ou a uma área
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#o-assistente-escolhido" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        O assistente escolhido
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ia-do-assistente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        IA do assistente
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#modelos-prontos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modelos prontos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Modelos prontos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#idioma-do-assistente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Idioma do assistente
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modo-lgpd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modo LGPD
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#canais-e-integracoes-diretas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Canais e integrações diretas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#atender-pela-fila-nativa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Atender pela fila nativa
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Atender pela fila nativa">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#quem-atender-primeiro" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quem atender primeiro
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#adiar-uma-conversa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adiar uma conversa
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#copiloto-na-conversa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Copiloto na conversa
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#transferencias-e-notas-internas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Transferências e notas internas
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#notificacoes-e-leitura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Notificações e leitura
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#distribuir-novos-atendimentos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Distribuir novos atendimentos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ler-os-relatorios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ler os relatórios
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contatos-e-identidade" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contatos e identidade
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#organizacoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Organizações
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Organizações">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ia-da-empresa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        IA da empresa
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#papeis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Papéis
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#aparencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Aparência
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#estados-das-listas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Estados das listas
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../estado/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Disponibilidade e pré-requisitos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Referência técnica
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Referência técnica
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../engenharia/arquitetura/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arquitetura
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../engenharia/fluxo-mensagem/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fluxo de uma mensagem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../engenharia/apis-e-dados/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    APIs e dados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../engenharia/configuracao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Configuração dos serviços
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../engenharia/producao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Instalação, atualização e restauração
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../engenharia/escalar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Colocar à venda e crescer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../engenharia/desenvolvimento/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Desenvolvimento
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../engenharia/painel-local/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testar o Painel localmente
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../engenharia/lp-demo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Demonstração pública
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Índice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#acesso-e-contas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acesso e contas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#para-quem-e" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Para quem é
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#o-menu-organizado-pela-sua-rotina" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        O menu, organizado pela sua rotina
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#administracao-da-plataforma" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Administração da plataforma
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ir-direto-a-um-cliente-ou-a-uma-area" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ir direto a um cliente ou a uma área
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#o-assistente-escolhido" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        O assistente escolhido
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ia-do-assistente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        IA do assistente
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#modelos-prontos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modelos prontos
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Modelos prontos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#idioma-do-assistente" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Idioma do assistente
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modo-lgpd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modo LGPD
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#canais-e-integracoes-diretas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Canais e integrações diretas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#atender-pela-fila-nativa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Atender pela fila nativa
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Atender pela fila nativa">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#quem-atender-primeiro" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quem atender primeiro
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#adiar-uma-conversa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adiar uma conversa
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#copiloto-na-conversa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Copiloto na conversa
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#transferencias-e-notas-internas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Transferências e notas internas
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#notificacoes-e-leitura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Notificações e leitura
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#distribuir-novos-atendimentos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Distribuir novos atendimentos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ler-os-relatorios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ler os relatórios
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contatos-e-identidade" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contatos e identidade
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#organizacoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Organizações
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Organizações">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ia-da-empresa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        IA da empresa
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#papeis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Papéis
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#aparencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Aparência
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#estados-das-listas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Estados das listas
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="painel-nativo-acesso-direto-a-painel">Painel nativo: acesso direto a /painel<a class="headerlink" href="#painel-nativo-acesso-direto-a-painel" title="Permanent link">&para;</a></h1>
+<p>Use este guia se você entra com <strong>e-mail e senha do motor TARS</strong> e vê <strong>Visão geral</strong>, <strong>Fila de atendimento</strong> e <strong>Segurança</strong> no menu. Esse acesso continua disponível para quem trabalha com assistentes e canais diretos.</p>
+<p>Se você escolhe uma conta e abre <strong>Assistente de IA</strong> dentro do <strong>TARS Painel</strong>, siga o <a href="../painel/">guia do administrador</a> ou o <a href="../atendimento/">guia de atendimento</a>. Nesse caso, as caixas, os agentes e as conversas ficam no próprio Painel. Não crie uma segunda conta nem reconecte o canal para tentar recuperar o acesso.</p>
+<h2 id="acesso-e-contas">Acesso e contas<a class="headerlink" href="#acesso-e-contas" title="Permanent link">&para;</a></h2>
+<p>Abra <code>/painel</code> no endereço do motor indicado pela sua equipe. Sem sessão, você vai para <code>/login</code>. Em <strong>Acesso direto ao motor</strong>, informe seu e-mail, sua senha e, se tiver ativado a verificação em duas etapas, o código do autenticador ou um código de recuperação. Para redefinir a senha, veja <a href="../recuperacao-conta/">Recuperação de conta</a>.</p>
+<p>No primeiro acesso, abra o link de convite do motor e use <strong>Criar conta</strong> com o e-mail convidado. Depois, aceite o convite. Se recebeu um convite para o <strong>TARS Painel</strong>, use o link da própria empresa. Não crie uma segunda conta no motor.</p>
+<p>Uma conta pode ser titular de vários assistentes e receber convites para outros. O convite dá acesso ao assistente escolhido, não a todos os assistentes de quem convidou.</p>
+<h2 id="para-quem-e">Para quem é<a class="headerlink" href="#para-quem-e" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Vai atender agora?</strong> Comece pela <a href="#atender-pela-fila-nativa">fila</a>. No celular, toque em <strong>Menu</strong> para abrir a navegação.</li>
+<li><strong>Vai configurar o primeiro assistente?</strong> Escolha um <a href="#modelos-prontos">modelo</a>, revise o conteúdo e faça um teste antes de ligar o canal.</li>
+<li><strong>Vai administrar a equipe?</strong> Confira o assistente selecionado antes de <a href="#papeis">gerar um convite</a>.</li>
+</ul>
+<h2 id="o-menu-organizado-pela-sua-rotina">O menu, organizado pela sua rotina<a class="headerlink" href="#o-menu-organizado-pela-sua-rotina" title="Permanent link">&para;</a></h2>
+<p>No topo do menu, clique no seu nome para abrir <strong>Organizações</strong>, <strong>Equipe</strong>, <strong>Integrações</strong>, <strong>Segurança</strong>, aparência e saída. As opções dependem do seu acesso. Quem atende apenas as caixas da empresa vê a fila, sem atalhos de administração do assistente. No celular, abra <strong>Menu</strong> primeiro.</p>
+<table>
+<thead>
+<tr>
+<th>Área e endereço</th>
+<th>O que fazer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Visão geral</strong> · <code>/painel</code></td>
+<td>Abra a caixa que precisa de atendimento, revise lacunas e alertas e acompanhe os resultados por período e canal. Selecione um dia para consultar as conversas.</td>
+</tr>
+<tr>
+<td><strong>Fila de atendimento</strong> · <code>/painel/atendimento</code></td>
+<td>Assuma, responda e resolva atendimentos. Cadastre atalhos em <strong>Respostas prontas</strong>.</td>
+</tr>
+<tr>
+<td><strong>Relatórios</strong> · <code>/painel/relatorios</code></td>
+<td>Compare atendimentos por dia, caixa, time e primeira pessoa a responder. Requer administração da empresa.</td>
+</tr>
+<tr>
+<td><strong>Automações</strong> · <code>/painel/automacoes</code></td>
+<td>Distribua novos atendimentos por caixa e canal e confira o histórico. Requer administração da empresa.</td>
+</tr>
+<tr>
+<td><strong>Clientes › Conversas</strong> · <code>/painel/conversas</code></td>
+<td>Busque por cliente, telefone ou trecho. Filtre por assistente, canal e período. Exporte a lista ou abra a ficha do cliente.</td>
+</tr>
+<tr>
+<td><strong>Clientes › Contatos</strong> · <code>/painel/contatos</code></td>
+<td>Edite o cadastro, consulte o histórico de cada canal e confira as identidades antes de juntar fichas.</td>
+</tr>
+<tr>
+<td><strong>Base de conhecimento</strong> · <code>/painel/configuracoes/conhecimento</code></td>
+<td>Revise <strong>Documentos</strong>, transforme <strong>Perguntas sem resposta</strong> em rascunhos, execute <strong>Testes</strong> e consulte <strong>Publicações</strong>. Use <strong>Validar e publicar</strong> para colocar a versão em uso.</td>
+</tr>
+<tr>
+<td><strong>Assistentes</strong> · <code>/painel/configuracoes/assistentes</code></td>
+<td>Escolha a <a href="#ia-do-assistente">IA do assistente</a>, edite nome, identidade, motor e regras. Configure <strong>Canais</strong> e alertas, consulte <strong>Versões</strong> e restaure uma configuração quando necessário.</td>
+</tr>
+<tr>
+<td><strong>Operação</strong> · <code>/painel/operacao</code></td>
+<td>Acompanhe canais, consumo de IA, alertas, falhas e documentos usados. Confira o que falhou antes de tentar de novo.</td>
+</tr>
+<tr>
+<td><strong>Integrações</strong> · <code>/painel/configuracoes/ferramentas</code></td>
+<td>Configure consultas e ações externas, Zendesk, Fraus, chaves de API e webhooks por assistente.</td>
+</tr>
+<tr>
+<td><strong>Organizações</strong> · <code>/painel/configuracoes/organizacoes</code></td>
+<td>Consulte suas caixas ou administre os acessos da empresa.</td>
+</tr>
+<tr>
+<td><strong>Equipe</strong> · <code>/painel/configuracoes/equipe</code></td>
+<td>Gerencie convites, permissões, histórico de alterações e transferência de titularidade.</td>
+</tr>
+<tr>
+<td><strong>Segurança</strong> · <code>/painel/configuracoes/seguranca</code></td>
+<td>Altere senha e segundo fator, encerre outras sessões, consulte a atividade da conta, baixe seus dados ou exclua a conta.</td>
+</tr>
+</tbody>
+</table>
+<p>Os atalhos <code>/painel/feedback</code> e <code>/painel/configuracoes/avaliacoes</code> abrem, respectivamente, <strong>Perguntas sem resposta</strong> e <strong>Testes</strong> na Base de conhecimento.</p>
+<h2 id="administracao-da-plataforma">Administração da plataforma<a class="headerlink" href="#administracao-da-plataforma" title="Permanent link">&para;</a></h2>
+<p>Somente o titular configurado em <code>TARS_PROPRIETARIO_ID</code> vê <strong>Plataforma → Administração</strong> (<code>/painel/admin</code>). Ative o segundo fator em <strong>Segurança</strong>. Administrar uma empresa ou trabalhar no comercial não concede acesso à administração da plataforma.</p>
+<ul>
+<li>Use <strong>Nova empresa</strong> para criar uma organização e convidar o primeiro administrador. Para localizar uma conta nativa existente, busque pelo nome, e-mail, ID ou empresa. Contas do login único e operadores comerciais não aparecem no diretório.</li>
+<li>Na ficha, edite o nome, renomeie uma empresa que a pessoa administra, encerre sessões, suspenda ou reative o acesso. A suspensão impede login e encerra sessões, sem pausar o atendimento automático. Registre o motivo sem dados sensíveis e confirme com sua própria senha e o segundo fator, se ativo.</li>
+<li><strong>Entrar no painel</strong> inicia uma consulta de suporte de até 15 minutos em todas as abas dessa sessão. Use apenas quando autorizado a prestar suporte. A consulta não permite enviar mensagens, alterar configurações nem acessar a segurança da conta. Escolha <strong>Sair da consulta</strong> para voltar à administração. O histórico na ficha mostra o motivo, o horário e a validade ou encerramento das consultas.</li>
+</ul>
+<h2 id="ir-direto-a-um-cliente-ou-a-uma-area">Ir direto a um cliente ou a uma área<a class="headerlink" href="#ir-direto-a-um-cliente-ou-a-uma-area" title="Permanent link">&para;</a></h2>
+<p>Clique em <strong>Ir para…</strong> no menu ou use <strong>Ctrl+K</strong> (<strong>⌘+K</strong> no Mac). Digite parte do nome, da mensagem ou da área e confirme com <strong>Enter</strong>. A lista traz os clientes em aberto entre os 200 atendimentos carregados e só as áreas que o seu acesso permite.</p>
+<h2 id="o-assistente-escolhido">O assistente escolhido<a class="headerlink" href="#o-assistente-escolhido" title="Permanent link">&para;</a></h2>
+<p><strong>Assistentes</strong>, <strong>Base de conhecimento</strong>, <strong>Integrações</strong>, <strong>Equipe</strong> e <strong>Respostas prontas</strong> compartilham a seleção guardada neste navegador. Com apenas um assistente, o seletor pode não aparecer. Se você administra duas lojas, confira o nome antes de publicar, convidar alguém ou conectar um canal. Os filtros da lista de conversas são independentes.</p>
+<h2 id="ia-do-assistente">IA do assistente<a class="headerlink" href="#ia-do-assistente" title="Permanent link">&para;</a></h2>
+<p>Em <strong>Assistentes → Novo assistente</strong>, escolha <strong>IA do assistente</strong> ao lado das opções de criação. Para alterar depois, selecione o assistente na lista e abra a aba <strong>IA</strong>. Só o titular de um assistente pessoal ou o administrador da empresa de uma caixa pode fazer essa escolha. O acesso de suporte não permite consultar nem alterar a chave.</p>
+<table>
+<thead>
+<tr>
+<th>Escolha</th>
+<th>Quem fornece a IA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>IA do TARS</strong></td>
+<td>A plataforma. É a opção inicial de um assistente pessoal. Em uma caixa, esta escolha não muda quando a empresa troca de chave.</td>
+</tr>
+<tr>
+<td><strong>Chave própria (Groq)</strong></td>
+<td>A conta da Groq associada à chave exclusiva deste assistente. Não há uso da conta da empresa nem do TARS se o provedor falhar.</td>
+</tr>
+<tr>
+<td><strong>Padrão da empresa</strong></td>
+<td>Só para caixas, inclusive ao criar em <strong>Organizações → Caixas</strong>. Acompanha a <a href="#ia-da-empresa">escolha da empresa</a>, sem copiar a chave.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Salvar IA</strong> vale nas próximas solicitações, inclusive nos canais já publicados. Não altera outros assistentes nem publica o rascunho. A chave não faz parte das versões. <strong>Trocar chave</strong> substitui a atual. Ao mudar de uma chave própria para outra opção, confirme a exclusão. Antes de transferir a titularidade, remova a chave própria.</p>
+<p>Em <strong>Identidade → Motor de IA (avançado)</strong>, configure modelo, idioma e limites. Com chave Groq, o provedor fica fixo. Com servidor de texto próprio do TARS, o operador define o modelo. Essas preferências do rascunho precisam de publicação, ao contrário da escolha feita na aba <strong>IA</strong>.</p>
+<h2 id="modelos-prontos">Modelos prontos<a class="headerlink" href="#modelos-prontos" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Em <strong>Assistentes</strong>, escolha <strong>Criar o primeiro assistente</strong> ou <strong>Novo assistente</strong>.</li>
+<li>Use <strong>Em branco</strong> para começar sem conteúdo, ou escolha <strong>Loja</strong>, <strong>Restaurante ou delivery</strong>, <strong>Clínica ou consultório</strong>, <strong>Prestador de serviços</strong> ou <strong>Escola ou cursos</strong>. O modelo sugere um nome se o campo estiver vazio. Revise e clique em <strong>Criar</strong>.</li>
+<li>Em <strong>Identidade</strong>, confira instruções e exemplos. Em <strong>Regras de atendimento</strong>, revise horários, assuntos proibidos, encaminhamento, respostas rápidas e dados pedidos. O modelo de clínica já pede nome e telefone; mantenha apenas o necessário. Clique em <strong>Gravar</strong>.</li>
+<li>Na <strong>Base de conhecimento</strong>, abra o documento de exemplo em rascunho. Substitua cada <code>[preencha: …]</code> por uma informação confirmada e retire o aviso de modelo. Por exemplo, troque <code>[preencha: prazo de troca]</code> pelo prazo aprovado pela loja.</li>
+<li>Em <strong>Testes</strong>, pergunte “Até quando posso trocar um produto?” e confira a resposta. Os dois casos de exemplo são informativos. Se um caso obrigatório falhar, corrija antes de publicar.</li>
+<li>Use <strong>Validar e publicar</strong> na Base. <strong>Criar</strong> não publica e <strong>Gravar</strong> salva as alterações para revisão. Confira a versão em <strong>Publicações</strong>. Veja <a href="../conhecimento/">Conhecimento</a> e <a href="../publicacao-operacao/">Publicação e operação</a>.</li>
+</ol>
+<p>Os modelos também criam três atalhos para a equipe: <code>/ola</code>, <code>/verificando</code> e <code>/encerrar</code>. Revise-os na fila antes de usar. Esses textos são para envio pelo atendente; as <strong>Respostas rápidas</strong> das regras são opções mostradas ao cliente.</p>
+<h3 id="idioma-do-assistente">Idioma do assistente<a class="headerlink" href="#idioma-do-assistente" title="Permanent link">&para;</a></h3>
+<p>Em <strong>Identidade › Idioma</strong>, escolha <strong>Automático</strong>, <strong>Português do Brasil</strong>, <strong>Inglês</strong>, <strong>Espanhol</strong> ou <strong>Outro…</strong> para informar um idioma. No automático, a última mensagem orienta o idioma da resposta. Uma mensagem curta pode não bastar para identificar o idioma. Revise separadamente os textos fixos, como o aviso de fora do horário: eles saem como você os escreveu.</p>
+<h3 id="modo-lgpd">Modo LGPD<a class="headerlink" href="#modo-lgpd" title="Permanent link">&para;</a></h3>
+<p>Em <strong>Regras de atendimento</strong>, decida se quer mascarar CPF, e-mail e telefone nas solicitações de texto à IA. Confira as exceções por canal, grave e publique. Isso não apaga dados do histórico. Veja <a href="../seguranca/#modo-lgpd">o que fica de fora da máscara</a>.</p>
+<h2 id="canais-e-integracoes-diretas">Canais e integrações diretas<a class="headerlink" href="#canais-e-integracoes-diretas" title="Permanent link">&para;</a></h2>
+<p>Em <strong>Assistentes › Canais</strong>, escolha o assistente da caixa e configure o <a href="../../integracoes/webchat/">chat do site</a>, o <a href="../../integracoes/telegram/">Telegram direto</a> ou o <strong>WhatsApp Cloud API</strong>. Um bot ou número só pode estar conectado a uma caixa nativa por vez. Se o canal já pertence ao TARS Painel, administre-o por lá.</p>
+<p>No WhatsApp, um administrador informa o ID do número, o token de acesso e o segredo do aplicativo da Meta. Copie a URL e o código de verificação para o webhook na Meta e assine o evento <code>messages</code>. A verificação da URL não garante que as mensagens estejam chegando. Faça uma troca de teste com um número autorizado antes de liberar o canal. As mensagens vão para atendimento humano; responda dentro da janela de atendimento do WhatsApp. Se o envio ficar sem confirmação, confira o histórico antes de tentar de novo.</p>
+<p>Na fila, envie ou baixe um PDF, PNG ou JPEG de até 2 MiB por mensagem. No Telegram e WhatsApp, limite a legenda a 1.024 caracteres. Arquivos destinados à equipe ficam vinculados à mensagem, seguem sua retenção e não entram no JSON da conta. Não use anexos para compartilhar credenciais.</p>
+<p>Em <strong>Integrações</strong>, cada aba tem um endereço próprio:</p>
+<ul>
+<li><strong>Consultas a sistemas (API)</strong> · <code>/painel/configuracoes/ferramentas</code>: <a href="../../integracoes/ferramentas/">consultar dados ou propor uma ação</a> que exige confirmação do cliente.</li>
+<li><strong>Zendesk</strong> · <code>/painel/configuracoes/zendesk</code>: <a href="../../integracoes/zendesk/">criar tickets e importar artigos</a> para revisão.</li>
+<li><strong>Fraus</strong> · <code>/painel/configuracoes/fraus</code>: configurar o envio para análise, se autorizado. Configurar o destino não comprova o recebimento; confira o <a href="../../estado/">estado da integração</a>.</li>
+<li><strong>API e webhooks</strong> · <code>/painel/configuracoes/api</code>: <a href="../../integracoes/api-webhooks/">gerenciar chaves e notificações de eventos</a>.</li>
+</ul>
+<h2 id="atender-pela-fila-nativa">Atender pela fila nativa<a class="headerlink" href="#atender-pela-fila-nativa" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Em <strong>Fila de atendimento</strong>, escolha uma caixa ou mantenha <strong>Todas as caixas</strong>. <strong>Comigo</strong> reúne os atendimentos sob sua responsabilidade e os destinados aos seus times. <strong>Menções</strong> reúne conversas em que alguém marcou você. A busca considera nome, caixa, time, canal, motivo, prévia da última mensagem e etiquetas nos 200 itens carregados. <strong>Atualizar fila</strong> busca as mudanças sem recarregar a página.</li>
+<li>Selecione uma conversa com um clique ou use as setas na lista e <strong>Enter</strong>. Confira a empresa e a caixa. No celular, use <strong>Ver contato</strong> para abrir a ficha e as setas de voltar para retornar à conversa ou à lista.</li>
+<li>Na ficha, confira o motivo e o responsável. Se o atendimento estiver livre, clique em <strong>Assumir</strong>. A primeira resposta também assume um atendimento livre. Em <strong>Detalhes do atendimento</strong>, consulte o resumo e ajuste status, etiquetas, pausa do bot e, se tiver permissão, prioridade.</li>
+<li>Digite <code>/</code> para escolher um atalho ou peça uma sugestão ao copiloto. Revise antes de clicar em <strong>Enviar</strong> ou usar <strong>Ctrl+Enter</strong> (<strong>⌘+Enter</strong> no Mac). Cada conversa mantém seu rascunho enquanto a fila estiver aberta, inclusive se trocar de caixa. Sair da tela ou recarregar a página descarta os rascunhos.</li>
+<li><strong>Resolver</strong> encerra o atendimento. No Webchat e no Telegram diretos, isso aciona a pesquisa de satisfação de 1 a 5. Use <strong>Reabrir atendimento</strong> para retomar. <strong>Fechar conversa</strong> apenas recolhe a conversa na tela.</li>
+</ol>
+<h3 id="quem-atender-primeiro">Quem atender primeiro<a class="headerlink" href="#quem-atender-primeiro" title="Permanent link">&para;</a></h3>
+<p>A fila mostra primeiro quem <strong>espera resposta</strong> há mais tempo. O relógio começa na primeira mensagem do cliente ainda sem resposta da equipe. Mensagens seguidas não o reiniciam. Casos com prioridade <strong>Urgente</strong> passam à frente enquanto esperam. O tempo muda de cor aos 15 minutos e a partir de 1 hora, contando também o período fora do expediente.</p>
+<p>A linha <strong>Motivo</strong>, acima do histórico, abre o motivo da transferência e a nota que a IA deixou. Ao resolver, <strong>Atender próximo</strong> abre a conversa seguinte que você pode responder.</p>
+<h3 id="adiar-uma-conversa">Adiar uma conversa<a class="headerlink" href="#adiar-uma-conversa" title="Permanent link">&para;</a></h3>
+<p>Use <strong>Adiar</strong> quando o próximo passo não depende de você agora. Escolha 1 hora, 3 horas, amanhã ou segunda às 9h. A conversa sai de <strong>Em aberto</strong> e fica em <strong>Adiados</strong>. Ela volta na hora marcada ou assim que o cliente escrever. <strong>Trazer de volta</strong> desfaz.</p>
+<p>O adiamento vale para toda a equipe da caixa. Assumir, responder, transferir ou resolver também encerra o adiamento.</p>
+<h3 id="copiloto-na-conversa">Copiloto na conversa<a class="headerlink" href="#copiloto-na-conversa" title="Permanent link">&para;</a></h3>
+<p><strong>Sugerir</strong> usa o assistente publicado e as regras de privacidade do canal. Envia o contexto recente ao provedor de IA, sem notas privadas. Verifique a versão e as fontes; se não houver fonte, confirme os fatos antes de responder. A sugestão não sai para o cliente. Se você já estiver digitando, pode manter seu texto ou confirmar a substituição.</p>
+<p>Assumir pausa o bot. Confira <strong>Bot pausado</strong> na fila e no cabeçalho da conversa. <strong>Retomar bot</strong> libera as próximas mensagens, sem responder retroativamente. No WhatsApp, isso não ativa respostas automáticas em um canal que não as oferece.</p>
+<p>A sugestão consome a cota diária do assistente. Sem publicação, sem cota ou com a IA fora do ar, continue digitando e enviando manualmente.</p>
+<h3 id="transferencias-e-notas-internas">Transferências e notas internas<a class="headerlink" href="#transferencias-e-notas-internas" title="Permanent link">&para;</a></h3>
+<p>Se duas pessoas tentarem assumir ou enviar a primeira resposta juntas, apenas uma assume. A outra continua vendo a conversa, mas não envia uma segunda resposta ao cliente.</p>
+<ul>
+<li>Para transferir um atendimento seu, abra <strong>Responsável</strong> na ficha, escolha uma pessoa ou um time da mesma caixa e clique em <strong>Confirmar transferência</strong>. Quem gerencia a caixa também pode distribuir os atendimentos. Para liberar um atendimento, escolha <strong>Sem responsável</strong> e <strong>Devolver à fila</strong>.</li>
+<li>Quando o destino é um time, o atendimento fica aguardando alguém desse time assumir. Se outra pessoa já mudou a distribuição, confira o responsável atualizado antes de tentar de novo.</li>
+<li>Para pedir ajuda sem falar com o cliente, abra <strong>Notas internas</strong>, escreva a nota e, se quiser, escolha uma pessoa em <strong>Mencionar</strong>. Clique em <strong>Salvar nota</strong>. A equipe com acesso de atendimento à caixa vê a nota na ficha. Ela não aparece na conversa do cliente e não conta como mensagem não lida.</li>
+<li>Quando o bot transfere a conversa, a <strong>IA do TARS</strong> deixa ali um resumo. Veja <a href="../triagem-ia/#ler-a-nota">como ler a nota</a>.</li>
+</ul>
+<h3 id="notificacoes-e-leitura">Notificações e leitura<a class="headerlink" href="#notificacoes-e-leitura" title="Permanent link">&para;</a></h3>
+<p>A fila consulta as caixas autorizadas a cada poucos segundos. O topo do painel avisa quando há um novo atendimento ou mensagem em outra conversa, sem expor o texto do cliente. Se a conexão falhar, o painel avisa e tenta reconectar. O Webchat também recupera as respostas pendentes na mesma sessão.</p>
+<p>O título da aba do navegador mostra quantas mensagens não lidas existem, como <strong>(3)</strong>. Para receber também um aviso do sistema com o painel em segundo plano, abra o menu da conta e ligue <strong>Avisar neste computador</strong>. O aviso informa a caixa, sem o texto do cliente. O painel precisa estar aberto em alguma aba. Navegadores de celular podem não oferecer esse aviso.</p>
+<p>O número ao lado da conversa conta mensagens do cliente desde a abertura do atendimento que você ainda não leu. O menu soma as não lidas de todas as suas caixas, mesmo quando a lista está filtrada. Chegar ao fim do histórico com a conversa visível confirma a leitura só para a sua conta. Fechar o atendimento retira a pendência da fila aberta.</p>
+<h2 id="distribuir-novos-atendimentos">Distribuir novos atendimentos<a class="headerlink" href="#distribuir-novos-atendimentos" title="Permanent link">&para;</a></h2>
+<p>Em <strong>Automações</strong>, selecione a empresa, escolha a caixa, o canal (ou todos) e o time de destino. Salve e ative separadamente. Só uma regra pode ficar ativa para a mesma caixa e canal. A regra específica vence a geral; se seu time perder acesso ou ficar sem pessoas aptas, o atendimento fica sem time. Consulte o histórico para distinguir uma distribuição de um destino indisponível.</p>
+<p>A regra atua uma vez, na abertura. Novas mensagens, transferências e reaberturas não redistribuem a conversa. Desativar não muda os atendimentos existentes.</p>
+<h2 id="ler-os-relatorios">Ler os relatórios<a class="headerlink" href="#ler-os-relatorios" title="Permanent link">&para;</a></h2>
+<p>O período seleciona os atendimentos <strong>abertos</strong> nas datas indicadas (até 366 dias, inclusive). A Visão geral acompanha a operação e as avaliações recebidas no período. Em <strong>Relatórios</strong>, a nota acompanha o atendimento de origem mesmo quando chega depois.</p>
+<ul>
+<li><strong>Volume</strong> conta cada atendimento uma vez. A transferência não reinicia o relógio. O time é o primeiro conhecido, não o time atual da pessoa.</li>
+<li><strong>Espera</strong> é a média da abertura até a primeira resposta humana bem-sucedida. Não entram bot, automações, falhas nem casos ainda sem resposta. O recorte por atendente usa quem deu essa resposta, não quem encerrou. No histórico antigo, mensagens ambíguas entre mais de um atendimento não são atribuídas.</li>
+<li><strong>Resolução</strong> considera apenas atendimentos encerrados. Reabrir retira o caso dessa média até o novo encerramento. Conta-se desde a abertura inicial, incluindo o intervalo em que ficou resolvido.</li>
+<li><strong>Satisfação</strong> é a média das notas recebidas de 1 a 5. Sem observações, as médias ficam sem valor, não em zero.</li>
+</ul>
+<h2 id="contatos-e-identidade">Contatos e identidade<a class="headerlink" href="#contatos-e-identidade" title="Permanent link">&para;</a></h2>
+<p>As fichas são separadas por assistente. Uma identidade de canal pode reunir várias mensagens. Duas sessões do site não provam que se trata da mesma pessoa. Nome e e-mail podem vir da identificação opcional do chat ou ser preenchidos pela equipe.</p>
+<p>Antes de juntar fichas, compare os históricos e confirme a identidade com a pessoa. A junção só ocorre dentro do mesmo assistente e fica na auditoria. Para obter as mensagens de um caso, abra <strong>Conversas</strong>, aplique os filtros e selecione <strong>Exportar lista…</strong> (Excel, CSV, JSON ou JSONL). Para uma conversa aberta, use <strong>Exportar planilha</strong> ou <strong>Exportar JSON</strong>.</p>
+<h2 id="organizacoes">Organizações<a class="headerlink" href="#organizacoes" title="Permanent link">&para;</a></h2>
+<p>A operação do TARS cria a organização e envia o primeiro link em privado ao administrador. Criar uma organização não dá à operação acesso às conversas. Use <strong>Acesso direto ao motor</strong> com o e-mail convidado e confirme <strong>Aceitar convite</strong>. A mesma conta pode ter funções diferentes em empresas diferentes.</p>
+<ul>
+<li><strong>Pessoas:</strong> busque por nome, e-mail ou função. <strong>Gerenciar</strong> mostra os times e as caixas de um agente. Use <strong>Convidar pessoa</strong> e envie o link em privado. Ele vale por sete dias e é de uso único. Gerar outro para o mesmo endereço invalida o anterior. Mantenha pelo menos um administrador.</li>
+<li><strong>Times:</strong> use <strong>Novo time</strong> para agrupar agentes. Cada integrante recebe acesso às caixas do time.</li>
+<li><strong>Caixas:</strong> <strong>Nova caixa</strong> cria um assistente próprio, sem importar conversas nem ativar canais. <strong>Canais</strong> abre a configuração e <strong>Abrir fila</strong> mostra só as conversas dessa caixa. Agentes podem abrir a fila pelo nome da caixa em <strong>Minhas caixas</strong>.</li>
+</ul>
+<p>Em <strong>Gerenciar</strong>, confira quem tem acesso direto e quem entra por um time. Desmarcar acesso direto não retira acesso por time. Clique em <strong>Salvar acessos</strong> para aplicar as mudanças juntas. Cancelar ou pressionar Esc descarta a seleção sem apagar o time ou a caixa. Se houver conflito, recarregue a página e revise os acessos atuais.</p>
+<p>Administradores têm acesso a todas as caixas da empresa. Agentes atendem apenas nas caixas atribuídas, em <strong>Fila de atendimento</strong>. A seleção em Organizações muda a administração, não filtra a fila. <strong>Equipe</strong> continua controlando apenas os assistentes pessoais. O acesso pelo TARS Painel é separado.</p>
+<h3 id="ia-da-empresa">IA da empresa<a class="headerlink" href="#ia-da-empresa" title="Permanent link">&para;</a></h3>
+<p>Em <strong>Organizações → IA</strong>, o administrador define o padrão para novas caixas e para as que acompanham a empresa. Para alterar só uma, abra <strong>Organizações → Caixas → IA</strong> ou <strong>Assistentes → IA</strong>. As escolhas explícitas de cada assistente e as contas do Painel integrado não mudam.</p>
+<ul>
+<li><strong>IA do TARS</strong> é o padrão. A plataforma configura os provedores ou o servidor de modelos.</li>
+<li><strong>Chave da empresa (Groq)</strong> envia à Groq as solicitações de IA dessas caixas, inclusive testes, avaliação, imagens e classificação de documentos. O consumo pode gerar cobrança na conta da empresa. O TARS não usa outra chave nem outro provedor em caso de erro ou cota esgotada. O atendimento manual continua disponível.</li>
+</ul>
+<p>Cole a chave apenas no campo protegido. Salvar verifica o formato, não o saldo nem a autorização no provedor. Uma solicitação de teste consome cota. Depois de salvar, só aparecem os quatro últimos caracteres. <strong>Trocar chave</strong> afeta as próximas solicitações. <strong>Voltar à IA do TARS</strong> exige confirmação e exclui a chave do TARS, mas não a revoga na Groq.</p>
+<h2 id="papeis">Papéis<a class="headerlink" href="#papeis" title="Permanent link">&para;</a></h2>
+<p>Em <strong>Equipe › Convidar alguém</strong>, confira o assistente, preencha <strong>E-mail</strong> e <strong>Permissão</strong>, clique em <strong>Gerar convite</strong> e depois em <strong>Copiar link</strong>. Envie o link em privado. A pessoa deve entrar com o e-mail convidado. O convite vale por sete dias e pode ser revogado em <strong>Convites pendentes</strong>. Gerar outro para o mesmo endereço e assistente substitui o anterior ainda não aceito.</p>
+<table>
+<thead>
+<tr>
+<th>Papel</th>
+<th>Uso indicado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Atendente</strong></td>
+<td>Responder e organizar a fila.</td>
+</tr>
+<tr>
+<td><strong>Analista</strong></td>
+<td>Consultar números e conversas, sem alterar o assistente.</td>
+</tr>
+<tr>
+<td><strong>Editor</strong></td>
+<td>Operar a fila e editar o assistente e a base.</td>
+</tr>
+<tr>
+<td><strong>Administrador</strong></td>
+<td>Também gerenciar a equipe desse assistente.</td>
+</tr>
+</tbody>
+</table>
+<p>Em <strong>Membros</strong>, altere a permissão ou remova o acesso. Só o titular pode transferir ou apagar o assistente. Antes de sair da empresa, veja <a href="../seguranca/#dados-exportacao-e-exclusao">transferência, exportação e exclusão</a>.</p>
+<h2 id="aparencia">Aparência<a class="headerlink" href="#aparencia" title="Permanent link">&para;</a></h2>
+<p>Toque no seu nome no topo do menu. Em <strong>Aparência</strong>, escolha <strong>Claro</strong>, <strong>Escuro</strong> ou <strong>Automático</strong> para acompanhar o dispositivo. A preferência fica neste navegador e não altera o chat do cliente. Use <strong>Sair</strong> ao terminar.</p>
+<h2 id="estados-das-listas">Estados das listas<a class="headerlink" href="#estados-das-listas" title="Permanent link">&para;</a></h2>
+<p>Enquanto a lista carrega, aguarde os dados. Se estiver vazia, confira o assistente e limpe os filtros. Se aparecer erro, use <strong>Tentar de novo</strong>. Uma falha ao carregar não significa que os registros foram apagados.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Voltar para o topo
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "navigation.indexes", "content.code.copy", "content.code.annotate", "search.suggest", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado para \u00e1rea de transfer\u00eancia", "clipboard.copy": "Copiar para \u00e1rea de transfer\u00eancia", "search.result.more.one": "mais 1 nesta p\u00e1gina", "search.result.more.other": "# mais nesta p\u00e1gina", "search.result.none": "Nenhum documento encontrado", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Digite para iniciar a busca", "search.result.term.missing": "Ausente", "select.version": "Selecione a vers\u00e3o"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
